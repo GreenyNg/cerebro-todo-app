@@ -1,12 +1,8 @@
 # cerebro-todo-app
 Tickoff: a simple to-do list web app with user accounts. Built by Team Cerebro for the ATF AI Challenge warm-up. Next.js, TypeScript, Supabase, deployed on Vercel.
 
-# Tickoff: to-do list web app
-
-A small to-do list app with user accounts. Users sign up, make lists, add items, tick them off, and see the same data from any device.
-
-**Live URL:** `PASTE-YOUR-VERCEL-URL-HERE`
-**Test account:** `PASTE-EMAIL` / `PASTE-PASSWORD` (has several lists with a mix of done and open items)
+**Live URL:** `https://tickoff-todo-app.vercel.app/`
+**Test account:** `verdenehru@gmail.com` / `4test@tickoff` (has several lists with a mix of done and open items)
 
 ## What it does
 
