@@ -7,7 +7,7 @@ declare
   l1 uuid;
   l2 uuid;
 begin
-  select id into uid from auth.users where email = 'judge@example.com';
+  select id into uid from auth.users where email = 'verdenehru@gmail.com';
   if uid is null then
     raise exception 'No user with that email. Sign up in the app first.';
   end if;
